@@ -21,13 +21,11 @@
 
 | Main menu | Loading screen |
 |:---:|:---:|
-| ![Main menu](menu.png) | ![Loading screen](loading.png) |
+| ![Main menu](loading.png) | ![Loading screen](menu.png) |
 
 | In-game HUD | ClickGUI |
 |:---:|:---:|
-| ![HUD](hud.png) | ![ClickGUI](clickgui.png) |
-
-> Tip: put the four screenshot files (`menu.png`, `loading.png`, `hud.png`, `clickgui.png`) in the repository root to display them here.
+| ![HUD](clickgui.png) | ![ClickGUI](hud.png) |
 
 ---
 
