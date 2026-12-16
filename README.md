@@ -69,7 +69,6 @@ Always get the newest JAR from [Releases](https://github.com/m1na51/Nebula-clien
 ## Notes
 
 - The JAR is **unsigned** (the original signature was removed), so some antivirus tools may flag it. Add an exception if needed.
-- The Eye-of-Ender marker can be restyled with the optional `Nebula-Icon-ResourcePack.zip` released alongside the mod.
 - This is a fan rebrand, not affiliated with the original author.
 
 ## License
