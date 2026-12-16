@@ -47,8 +47,7 @@ Internal identifiers (`net/anubis` packages, `anubisplus` mod ID, mixin and conf
 | File | Minecraft | Java | Status |
 |---|---|---|---|
 | `Nebula Client 1.0.jar` | 1.21.11 | 21+ | Stable — recommended |
-| `Nebula Client 26.3 TEST.jar` | 26.3 | 25+ | Experimental remap, may crash |
-| `Nebula Client 1.0 (stara).jar` | 1.21.11 | 21+ | Previous build (backup) |
+
 
 Always get the newest JAR from [Releases](https://github.com/m1na51/Nebula-client/releases/latest).
 
