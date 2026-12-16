@@ -70,4 +70,4 @@ Always get the newest JAR from [Releases](https://github.com/m1na51/Nebula-clien
 
 ## License
 
-GPL-3.0-only. See [`LICENSE_anubis`](LICENSE_anubis). Original client © 4ldenz; rebrand and artwork by m1na51.
+GPL-3.0-only. See [`LICENSE_anubis`](LICENSE_anubis). Original client © 4ldenz; rebrand and artwork by m1ha51.
