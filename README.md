@@ -7,8 +7,6 @@ Rebranded copy of Anubis Client. The original Anubis JAR is not included.
 | File | Minecraft | Java | Status |
 |---|---|---|---|
 | `Nebula Client 1.0.jar` | 1.21.11 | 21+ | Stable, recommended |
-| `Nebula Client 26.3 TEST.jar` | 26.3 | 25+ | Experimental remap, may crash |
-| `Nebula Client 26.3.jar` | 26.3 | 25+ | Metadata-only label, does NOT work |
 
 ## Installation
 
